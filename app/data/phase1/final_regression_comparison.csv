@@ -1,0 +1,13 @@
+Dataset,Split,Model,MAE,RMSE,R2
+Solubility,Random,XGBoost,🏆 0.5996 ± 0.0040,🏆 0.9097 ± 0.0127,🏆 0.8475 ± 0.0023
+Solubility,Random,SMILES_LSTM,0.7071 ± 0.0172,1.0284 ± 0.0029,0.8050 ± 0.0081
+Solubility,Random,GCN,0.8170 ± 0.1097,1.2078 ± 0.1052,0.7286 ± 0.0547
+Solubility,Scaffold,XGBoost,🏆 0.7842 ± 0.0308,🏆 1.1924 ± 0.0769,🏆 0.7722 ± 0.0287
+Solubility,Scaffold,SMILES_LSTM,0.8771 ± 0.0172,1.2960 ± 0.0299,0.7313 ± 0.0180
+Solubility,Scaffold,GCN,1.0858 ± 0.1607,1.5392 ± 0.2176,0.6178 ± 0.0983
+Lipophilicity,Random,XGBoost,🏆 0.4804 ± 0.0118,🏆 0.6563 ± 0.0437,🏆 0.6888 ± 0.0481
+Lipophilicity,Random,SMILES_LSTM,0.5385 ± 0.0302,0.7259 ± 0.0447,0.6186 ± 0.0610
+Lipophilicity,Random,GCN,0.5785 ± 0.0207,0.7757 ± 0.0787,0.5637 ± 0.0953
+Lipophilicity,Scaffold,XGBoost,🏆 0.5570 ± 0.0197,🏆 0.7320 ± 0.0313,🏆 0.6218 ± 0.0438
+Lipophilicity,Scaffold,SMILES_LSTM,0.6208 ± 0.0173,0.8085 ± 0.0129,0.5402 ± 0.0049
+Lipophilicity,Scaffold,GCN,0.6475 ± 0.0515,0.8192 ± 0.0602,0.5243 ± 0.0859

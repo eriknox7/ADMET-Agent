@@ -1,0 +1,4 @@
+metric,value
+Spearman correlation,1.0
+Kendall correlation,0.9999999999999999
+Top-10 overlap among common evaluated molecules,1.0

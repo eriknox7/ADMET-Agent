@@ -1,0 +1,17 @@
+{
+    "dataset": "solubility",
+    "split_strategy": "random",
+    "seed": 42,
+    "model": "XGBoost",
+    "n_train": 7984,
+    "n_validation": 998,
+    "n_test": 998,
+    "n_features": 214,
+    "removed_feature": "Ipc",
+    "best_iteration": 848,
+    "validation_metrics": {
+        "MAE": 0.5794724109980687,
+        "RMSE": 0.8736167277815062,
+        "R2": 0.8605244534795837
+    }
+}

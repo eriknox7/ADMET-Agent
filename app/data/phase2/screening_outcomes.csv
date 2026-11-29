@@ -1,0 +1,4 @@
+strategy,fully_evaluated,rejected,deferred
+Exhaustive,1000,0,0
+Rule-Based,1000,0,0
+Adaptive,282,718,0

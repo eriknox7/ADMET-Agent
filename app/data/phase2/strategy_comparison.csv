@@ -1,0 +1,4 @@
+strategy,candidates,prediction_calls,calls_saved,savings_percent,runtime_seconds,fully_evaluated,rejected
+Exhaustive,1000,4000,0,0.0,42.18288254737854,1000,0
+Rule-Based,1000,4000,0,0.0,38.94430613517761,1000,0
+Adaptive,1000,2283,1717,42.925000000000004,57.938040018081665,282,718
