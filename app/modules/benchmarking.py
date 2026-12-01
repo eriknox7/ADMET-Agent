@@ -103,7 +103,7 @@ def regression_section(regression):
 
         metric = st.selectbox(
             "Metric",
-            ["MAE", "RMSE", "R²"],
+            ["MAE", "RMSE", "R2"],
             key="benchmark_reg_metric"
         )
 
